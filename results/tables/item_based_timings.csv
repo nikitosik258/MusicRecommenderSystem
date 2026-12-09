@@ -1,0 +1,9 @@
+﻿catalog,scenario,user_id,tracks,users,threshold,preparation_median_ms,recommend_median_ms,item_based_count,popularity_count,personalized_share,preparation_repeats,recommend_repeats
+1000,existing,10,1000,88,0.85,859.9775,28.1848,10,0,1.0,3,5
+1000,new_empty,,1000,88,0.85,859.9775,0.4099,0,10,0.0,3,5
+1000,new_known,,1000,88,0.85,859.9775,3.3286,6,4,0.6,3,5
+1000,removed_empty,382,1000,88,0.85,859.9775,0.4932,0,10,0.0,3,5
+2000,existing,10,2000,89,0.85,3338.9073,109.3927,10,0,1.0,3,5
+2000,new_empty,,2000,89,0.85,3338.9073,0.6201,0,10,0.0,3,5
+2000,new_known,,2000,89,0.85,3338.9073,2.4341,6,4,0.6,3,5
+2000,removed_empty,382,2000,89,0.85,3338.9073,0.5937,0,10,0.0,3,5

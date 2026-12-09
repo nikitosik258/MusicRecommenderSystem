@@ -1,0 +1,14 @@
+﻿,value
+users,99.0
+tracks,277253.0
+elements,27448047.0
+nnz,502747.0
+zeros,26945300.0
+density,0.018316312268045882
+sparsity,0.9816836877319541
+mean_per_track,1.8133149145365424
+mean_per_user,5078.252525252526
+max_per_track,42.0
+max_per_user,36746.0
+dense_float32_bytes,109792188.0
+dense_float64_bytes,219584376.0

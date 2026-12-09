@@ -1,0 +1,81 @@
+﻿catalog,scenario,user_id,rank,track_index,track_name,artist_name,score,source
+1000,existing,10,1,68869,Love Burns,Black Rebel Motorcycle Club,5.0,user_based
+1000,existing,10,2,792464,Break My Body,Pixies,5.0,user_based
+1000,existing,10,3,952895,Somewhere A Clock Is Ticking,Snow Patrol,4.98764367816092,user_based
+1000,existing,10,4,723883,Hysteria,Muse,4.839912280701755,user_based
+1000,existing,10,5,924176,Pain,Jimmy Eat World,4.839912280701755,user_based
+1000,existing,10,6,195473,"Nobody Move, Nobody Get Hurt",We Are Scientists,4.814784946236559,user_based
+1000,existing,10,7,294572,Welcome To The Jungle,Guns N' Roses,4.806623931623932,user_based
+1000,existing,10,8,43940,Blood On Our Hands,Death From Above 1979,4.757352941176471,user_based
+1000,existing,10,9,74543,Closer,Nine Inch Nails,4.757352941176471,user_based
+1000,existing,10,10,123096,Romantic Rights,Death From Above 1979,4.757352941176471,user_based
+1000,new_empty,,1,832509,Marching Bands Of Manhattan,Death Cab For Cutie,3.411764705882353,popularity
+1000,new_empty,,2,148175,Crooked Teeth,Death Cab For Cutie,3.3333333333333335,popularity
+1000,new_empty,,3,171290,Comfortably Numb,Pink Floyd,3.25,popularity
+1000,new_empty,,4,362728,Beautiful Day,U2,3.25,popularity
+1000,new_empty,,5,931970,Rebellion (Lies),Arcade Fire,3.2413793103448274,popularity
+1000,new_empty,,6,152144,Precious,Depeche Mode,3.2142857142857144,popularity
+1000,new_empty,,7,476654,Love Will Tear Us Apart,Boy Division,3.2,popularity
+1000,new_empty,,8,264984,Jenny Was A Friend Of Mine,The Killers,3.2,popularity
+1000,new_empty,,9,45876,Sultans Of Swing,Dire Straits,3.176470588235294,popularity
+1000,new_empty,,10,547337,The Well And The Lighthouse,Arcade Fire,3.176470588235294,popularity
+1000,new_known,,1,164844,Float On,Modest Mouse,4.6795907377490575,user_based
+1000,new_known,,2,677988,Lola,The Kinks,4.6795907377490575,user_based
+1000,new_known,,3,690647,Lazy Eye,Silversun Pickups,4.6795907377490575,user_based
+1000,new_known,,4,571705,Hey Joe,Jimi Hendrix,4.458333333333333,user_based
+1000,new_known,,5,180033,Breathe Me,Sia,4.333333333333333,user_based
+1000,new_known,,6,817684,Let Go,Frou Frou,4.333333333333333,user_based
+1000,new_known,,7,821435,Such Great Heights,The Postal Service,4.333333333333333,user_based
+1000,new_known,,8,907404,Sparks,Röyksopp,4.333333333333333,user_based
+1000,new_known,,9,911984,Everybody'S Changing,Keane,4.333333333333333,user_based
+1000,new_known,,10,934027,Alone In Kyoto,Air,4.333333333333333,user_based
+1000,removed_empty,382,1,832509,Marching Bands Of Manhattan,Death Cab For Cutie,3.411764705882353,popularity
+1000,removed_empty,382,2,148175,Crooked Teeth,Death Cab For Cutie,3.3333333333333335,popularity
+1000,removed_empty,382,3,171290,Comfortably Numb,Pink Floyd,3.25,popularity
+1000,removed_empty,382,4,362728,Beautiful Day,U2,3.25,popularity
+1000,removed_empty,382,5,931970,Rebellion (Lies),Arcade Fire,3.2413793103448274,popularity
+1000,removed_empty,382,6,152144,Precious,Depeche Mode,3.2142857142857144,popularity
+1000,removed_empty,382,7,476654,Love Will Tear Us Apart,Boy Division,3.2,popularity
+1000,removed_empty,382,8,264984,Jenny Was A Friend Of Mine,The Killers,3.2,popularity
+1000,removed_empty,382,9,45876,Sultans Of Swing,Dire Straits,3.176470588235294,popularity
+1000,removed_empty,382,10,547337,The Well And The Lighthouse,Arcade Fire,3.176470588235294,popularity
+2000,existing,10,1,68869,Love Burns,Black Rebel Motorcycle Club,5.0,user_based
+2000,existing,10,2,587036,Ain'T No Easy Way,Black Rebel Motorcycle Club,5.0,user_based
+2000,existing,10,3,587263,Olsen Olsen,Sigur Rós,5.0,user_based
+2000,existing,10,4,792464,Break My Body,Pixies,5.0,user_based
+2000,existing,10,5,876738,King Without A Crown,Matisyahu,5.0,user_based
+2000,existing,10,6,952895,Somewhere A Clock Is Ticking,Snow Patrol,5.0,user_based
+2000,existing,10,7,16448,Stockholm Syndrome,Muse,4.781601731601732,user_based
+2000,existing,10,8,321987,Africa,Toto,4.781601731601732,user_based
+2000,existing,10,9,410605,Stuck In The Middle With You,Stealers Wheel,4.781601731601732,user_based
+2000,existing,10,10,723883,Hysteria,Muse,4.781601731601732,user_based
+2000,new_empty,,1,233831,Welcome To The Black Parade,My Chemical Romance,3.5454545454545454,popularity
+2000,new_empty,,2,832509,Marching Bands Of Manhattan,Death Cab For Cutie,3.411764705882353,popularity
+2000,new_empty,,3,637128,Say It Right,Nelly Furtado,3.3636363636363638,popularity
+2000,new_empty,,4,148175,Crooked Teeth,Death Cab For Cutie,3.3333333333333335,popularity
+2000,new_empty,,5,24207,Destroy Everything You Touch,Ladytron,3.3076923076923075,popularity
+2000,new_empty,,6,310114,The Beginning Of The End,Nine Inch Nails,3.272727272727273,popularity
+2000,new_empty,,7,171290,Comfortably Numb,Pink Floyd,3.25,popularity
+2000,new_empty,,8,362728,Beautiful Day,U2,3.25,popularity
+2000,new_empty,,9,225524,Battery,Metallica,3.25,popularity
+2000,new_empty,,10,931970,Rebellion (Lies),Arcade Fire,3.2413793103448274,popularity
+2000,new_known,,1,867070,California Über Alles,Dead Kennedys,4.83989501312336,user_based
+2000,new_known,,2,4623,The First Song,Band Of Horses,4.771199506629664,user_based
+2000,new_known,,3,164844,Float On,Modest Mouse,4.771199506629664,user_based
+2000,new_known,,4,226868,Our Swords,Band Of Horses,4.771199506629664,user_based
+2000,new_known,,5,440587,Monsters,Band Of Horses,4.771199506629664,user_based
+2000,new_known,,6,502318,The Funeral,Band Of Horses,4.771199506629664,user_based
+2000,new_known,,7,652557,Part One,Band Of Horses,4.771199506629664,user_based
+2000,new_known,,8,677988,Lola,The Kinks,4.771199506629664,user_based
+2000,new_known,,9,690647,Lazy Eye,Silversun Pickups,4.771199506629664,user_based
+2000,new_known,,10,738130,The Great Salt Lake,Band Of Horses,4.771199506629664,user_based
+2000,removed_empty,382,1,233831,Welcome To The Black Parade,My Chemical Romance,3.5454545454545454,popularity
+2000,removed_empty,382,2,832509,Marching Bands Of Manhattan,Death Cab For Cutie,3.411764705882353,popularity
+2000,removed_empty,382,3,637128,Say It Right,Nelly Furtado,3.3636363636363638,popularity
+2000,removed_empty,382,4,148175,Crooked Teeth,Death Cab For Cutie,3.3333333333333335,popularity
+2000,removed_empty,382,5,24207,Destroy Everything You Touch,Ladytron,3.3076923076923075,popularity
+2000,removed_empty,382,6,310114,The Beginning Of The End,Nine Inch Nails,3.272727272727273,popularity
+2000,removed_empty,382,7,171290,Comfortably Numb,Pink Floyd,3.25,popularity
+2000,removed_empty,382,8,362728,Beautiful Day,U2,3.25,popularity
+2000,removed_empty,382,9,225524,Battery,Metallica,3.25,popularity
+2000,removed_empty,382,10,931970,Rebellion (Lies),Arcade Fire,3.2413793103448274,popularity

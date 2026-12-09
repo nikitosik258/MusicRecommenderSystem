@@ -1,0 +1,14 @@
+{
+  "catalog": 1000,
+  "filter": "none",
+  "user_k": 1,
+  "user_fallback": true,
+  "item_threshold": 0.85,
+  "item_fallback": true,
+  "cluster_test": true,
+  "cluster_threshold": 0.3,
+  "cluster_fallback": true,
+  "primary_algorithm": "item",
+  "selection_metric": "validation NDCG@10; tie: Recall, relevance coverage, preparation time, catalog size",
+  "selection_scope": "sequential, not exhaustive"
+}

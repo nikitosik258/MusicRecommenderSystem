@@ -1,0 +1,29 @@
+.block-container {padding-top: 4.5rem; max-width: 1280px;}
+.brand {display:flex; align-items:center; gap:.55rem; font-size:1.55rem; font-weight:800; margin:.4rem 0 1.2rem;}
+.brand svg {width:30px; height:30px; flex:none;}
+.eyebrow {color: inherit; border-left: 3px solid #1ED760; padding-left: .5rem; text-transform: uppercase; letter-spacing: .13em; font-weight: 800; font-size: .73rem;}
+.hero {background: linear-gradient(115deg,#112c1e,#1c5634); color: #fff; border-radius: 18px; padding: 1.5rem 1.8rem; margin-bottom: 1rem;}
+.hero h1 {color: #fff; font-size: 2rem; line-height: 1.12; margin: .25rem 0 .45rem;}
+.hero p {color: #d3e6d6; margin-bottom: 0;}
+.hero .eyebrow {color: #1ED760;}
+.section-note {opacity: .72; font-size: .92rem; margin-bottom: .6rem;}
+.metric-card {background: color-mix(in srgb, currentColor 7%, transparent); border: 1px solid color-mix(in srgb, currentColor 15%, transparent); border-radius: 14px; padding: .8rem 1rem; min-height: 95px;}
+.metric-card small {opacity: .68; font-size: .76rem;}
+.metric-card strong {display: block; font-size: 1.5rem; margin-top: .2rem;}
+.metric-card svg {width:24px; height:24px; display:block;}
+.track-card {background: color-mix(in srgb, currentColor 7%, transparent); border-radius: 12px; padding: .7rem 1rem; margin-bottom: .45rem; display: flex; align-items: center; gap: .8rem;}
+.track-number {opacity: .65; min-width: 1.5rem;}
+.vinyl {width:64px; height:64px; flex:none;}
+.track-text {flex: 1; min-width: 0;}
+.track-sub {opacity: .72; font-size: .82rem;}
+.track-score {text-align: right; font-size: .82rem;}
+.track-score strong {display: block; font-size: 1.25rem; color:inherit; border-bottom:2px solid #1ED760;}
+.track-score strong small {font-size:.8rem; color:inherit; opacity:.7;}
+.source-personal {color: inherit; border-bottom: 2px solid #1ED760; font-weight: 700;}
+.source-popular {opacity: .75; font-weight: 700;}
+[data-testid="stSidebar"] .stButton button {justify-content:flex-start; border-radius:10px; text-align:left;}
+[data-testid="stSidebar"] .stButton button[kind="primary"] {background:#294533; border-color:#294533; color:#fff;}
+@media (max-width: 600px) {.block-container {padding-top:4rem;} .vinyl {width:48px;height:48px;} .track-card {gap:.5rem;padding:.65rem;} .track-score {max-width:100px;} .hero h1 {font-size:1.6rem;}}
+
+/* ????????? ?????? Streamlit; ?????????? ??????? ??????? ???????? ?????????. */
+[data-testid="stToolbar"] {display: none;}

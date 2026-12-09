@@ -1,0 +1,9 @@
+﻿catalog,scenario,user_id,tracks,users,precompute_median_ms,recommend_median_us,precompute_repeats,recommend_repeats
+1000,existing,10,1000,88,1.3265,466.6,21,101
+1000,new,,1000,88,1.3265,0.7,21,101
+1000,new_with_known,,1000,88,1.3265,1.4,21,101
+1000,removed_with_known,382,1000,88,1.3265,1.4,21,101
+2000,existing,10,2000,89,2.5681,826.8,21,101
+2000,new,,2000,89,2.5681,0.7,21,101
+2000,new_with_known,,2000,89,2.5681,1.4,21,101
+2000,removed_with_known,382,2000,89,2.5681,1.4,21,101

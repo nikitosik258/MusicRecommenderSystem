@@ -1,0 +1,6 @@
+﻿ключ,значение,ключей с несколькими значениями,максимум значений
+user_index,user_id,0,1
+artist_index,artist_name,9,2
+track_index,track_name,24,2
+track_index,artist_name,8,2
+track_index,musicbrainz_track_id,0,1

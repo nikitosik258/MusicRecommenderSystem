@@ -1,0 +1,14 @@
+﻿,тип,уникальных,пропусков,доля пропусков
+user_index,int64,99,0,0.0
+artist_index,int64,29996,0,0.0
+track_index,int64,277253,0,0.0
+user_id,object,99,0,0.0
+timestamp,datetime64[ns],2024464,0,0.0
+musicbrainz_artist_id,object,29996,0,0.0
+artist_name,object,29539,0,0.0
+musicbrainz_track_id,object,277253,0,0.0
+track_name,object,217051,0,0.0
+gender,category,2,198075,0.09668033671065746
+age,float64,21,1442312,0.7039919717370783
+country,category,27,139319,0.06800155410926208
+signup_date,datetime64[ns],96,0,0.0

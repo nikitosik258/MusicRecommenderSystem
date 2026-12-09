@@ -1,0 +1,30 @@
+# Python and environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# Local tooling
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+# Local databases and data
+*.sqlite
+*.sqlite3
+*.db
+/data/user_data.sqlite3
+/data/user_data.sqlite3-*
+/data/raw/*
+/data/processed/*
+# Generated large files, but keep reports and experiment tables versionable
+/results/plots/*.npy
+/results/plots/*.npz
+/results/tables/*.parquet
+/results/tables/*.npy
+/results/tables/*.npz
